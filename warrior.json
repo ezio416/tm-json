@@ -1,5 +1,5 @@
 {
-    "next": 1795896000,
+    "next": 1795982400,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38221,6 +38221,17 @@
             "worldRecord": 49754,
             "mapId": "9f38ce25-b333-4695-86fd-28d4ee34f9fa",
             "goldTime": 55000
+        },
+        {
+            "authorTime": 48318,
+            "date": "2026-11-28",
+            "mapUid": "1PSO9lSeM2j4OGzuDaPwUWJbbPg",
+            "name": "Navy Reverie",
+            "reason": null,
+            "warriorTime": 48283,
+            "worldRecord": 48035,
+            "mapId": "25cdf265-9749-49a2-905d-9a22e215163a",
+            "goldTime": 52000
         }
     ],
     "Other": [
