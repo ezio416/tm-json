@@ -49177,8 +49177,29 @@
         "submitter": "43276c27-5cbe-48e6-a3a3-0b1550c80992",
         "timestampEnd": 1795975200,
         "timestampStart": 1795888800,
-        "timestampUpload": 1794606299,
+        "timestampUpload": 1795928263,
         "weekDay": 5,
+        "year": 2026
+    },
+    "CnB9FOkhisdB6wdVvDpFHceV4Xj": {
+        "author": "62e3dfa8-4410-4105-b482-05831f399bed",
+        "authorTime": 50613,
+        "bronzeTime": 76000,
+        "campaignId": 166384,
+        "goldTime": 54000,
+        "mapId": "601f4e43-2a9b-47dd-97f4-abdd57537fdc",
+        "mapUid": "CnB9FOkhisdB6wdVvDpFHceV4Xj",
+        "month": 11,
+        "monthDay": 29,
+        "name": "$s$i$0FFSlippery $FFFWhen $960Wood",
+        "number": 2343,
+        "seasonUid": "9d69818e-5bab-4154-9991-8f25043795bb",
+        "silverTime": 61000,
+        "submitter": "62e3dfa8-4410-4105-b482-05831f399bed",
+        "timestampEnd": 1796061600,
+        "timestampStart": 1795975200,
+        "timestampUpload": 1789515636,
+        "weekDay": 6,
         "year": 2026
     }
 }
