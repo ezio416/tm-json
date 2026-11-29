@@ -1,5 +1,5 @@
 {
-    "next": 1795982400,
+    "next": 1796068800,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38232,6 +38232,17 @@
             "worldRecord": 48035,
             "mapId": "25cdf265-9749-49a2-905d-9a22e215163a",
             "goldTime": 52000
+        },
+        {
+            "authorTime": 50613,
+            "date": "2026-11-29",
+            "mapUid": "CnB9FOkhisdB6wdVvDpFHceV4Xj",
+            "name": "$s$i$0FFSlippery $FFFWhen $960Wood",
+            "reason": null,
+            "warriorTime": 50141,
+            "worldRecord": 46836,
+            "mapId": "601f4e43-2a9b-47dd-97f4-abdd57537fdc",
+            "goldTime": 54000
         }
     ],
     "Other": [
