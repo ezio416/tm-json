@@ -721,7 +721,7 @@
         "timestampEnd": 1789315200,
         "timestampRankingSent": 0,
         "timestampStart": 1788710400,
-        "timestampUpload": 1778391225,
+        "timestampUpload": 1795740590,
         "week": 37,
         "year": 2026
     },
@@ -965,6 +965,28 @@
         "timestampStart": 1795366800,
         "timestampUpload": 1778926622,
         "week": 48,
+        "year": 2026
+    },
+    "fi6x2Qu5jgiBzy00lI8BK8A5bN4": {
+        "author": "38d2bfdc-30af-4b24-80c7-24d34daf121d",
+        "authorTime": 451291,
+        "bronzeTime": 677000,
+        "campaignId": 166385,
+        "goldTime": 479000,
+        "mapId": "46fcc5e1-94f0-4b2a-af99-b64ad1ac47ea",
+        "mapIndex": 0,
+        "mapUid": "fi6x2Qu5jgiBzy00lI8BK8A5bN4",
+        "name": "$sG - $dbaSanded Scree",
+        "number": 49,
+        "seasonUid": "4513dbf3-8ab6-45db-854a-295d768f727e",
+        "silverTime": 542000,
+        "submitter": "38d2bfdc-30af-4b24-80c7-24d34daf121d",
+        "timestampEdition": 1795782007,
+        "timestampEnd": 1796576400,
+        "timestampRankingSent": 0,
+        "timestampStart": 1795971600,
+        "timestampUpload": 1785619089,
+        "week": 49,
         "year": 2026
     }
 }
