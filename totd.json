@@ -2200,7 +2200,7 @@
         "submitter": "64043595-02fd-45e0-8d0e-caa5a8a26d1f",
         "timestampEnd": 1602694800,
         "timestampStart": 1602608400,
-        "timestampUpload": 1631576340,
+        "timestampUpload": 1795997159,
         "weekDay": 1,
         "year": 2020
     },
@@ -49200,6 +49200,27 @@
         "timestampStart": 1795975200,
         "timestampUpload": 1789515636,
         "weekDay": 6,
+        "year": 2026
+    },
+    "71IJWqGUE350fA2sjuj06V4RWy": {
+        "author": "77e81508-8431-42a3-941a-d77a809675c7",
+        "authorTime": 41817,
+        "bronzeTime": 63000,
+        "campaignId": 166264,
+        "goldTime": 45000,
+        "mapId": "4c09bf71-6861-4a24-9ce1-342e648263bb",
+        "mapUid": "71IJWqGUE350fA2sjuj06V4RWy",
+        "month": 11,
+        "monthDay": 30,
+        "name": "Bobcorn",
+        "number": 2344,
+        "seasonUid": "63287cfa-569f-40c4-a103-cc5d1b6d5e65",
+        "silverTime": 51000,
+        "submitter": "77e81508-8431-42a3-941a-d77a809675c7",
+        "timestampEnd": 1796148000,
+        "timestampStart": 1796061600,
+        "timestampUpload": 1792890293,
+        "weekDay": 0,
         "year": 2026
     }
 }
