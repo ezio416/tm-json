@@ -1,5 +1,5 @@
 {
-    "next": 1796068800,
+    "next": 1796144400,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38243,6 +38243,17 @@
             "worldRecord": 46836,
             "mapId": "601f4e43-2a9b-47dd-97f4-abdd57537fdc",
             "goldTime": 54000
+        },
+        {
+            "authorTime": 41817,
+            "date": "2026-11-30",
+            "mapUid": "71IJWqGUE350fA2sjuj06V4RWy",
+            "name": "Bobcorn",
+            "reason": null,
+            "warriorTime": 41688,
+            "worldRecord": 40778,
+            "mapId": "4c09bf71-6861-4a24-9ce1-342e648263bb",
+            "goldTime": 45000
         }
     ],
     "Other": [
