@@ -1,5 +1,5 @@
 {
-    "next": 1796144400,
+    "next": 1796155200,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -634,6 +634,19 @@
             "goldTime": 547000,
             "campaignId": 165938,
             "week": 48
+        },
+        {
+            "authorTime": 451291,
+            "mapUid": "fi6x2Qu5jgiBzy00lI8BK8A5bN4",
+            "name": "$sG - $dbaSanded Scree",
+            "number": 49,
+            "reason": null,
+            "warriorTime": 437793,
+            "worldRecord": 415294,
+            "mapId": "46fcc5e1-94f0-4b2a-af99-b64ad1ac47ea",
+            "goldTime": 479000,
+            "campaignId": 166385,
+            "week": 49
         }
     ],
     "Seasonal": [
