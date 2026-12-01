@@ -49222,5 +49222,26 @@
         "timestampUpload": 1792890293,
         "weekDay": 0,
         "year": 2026
+    },
+    "G80CAn38RlPmi6fVgdzlsV_pQ69": {
+        "author": "46dcc889-73cb-4df5-8b44-d5a5e6addfec",
+        "authorTime": 40268,
+        "bronzeTime": 61000,
+        "campaignId": 166545,
+        "goldTime": 43000,
+        "mapId": "fa5b84f9-4443-4b77-8cd4-e93a1d113829",
+        "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
+        "month": 12,
+        "monthDay": 1,
+        "name": "$7FD$s$iRally Lagoon",
+        "number": 2345,
+        "seasonUid": "87792fb7-f6b7-41ba-8324-c4098217de88",
+        "silverTime": 49000,
+        "submitter": "46dcc889-73cb-4df5-8b44-d5a5e6addfec",
+        "timestampEnd": 1796234400,
+        "timestampStart": 1796148000,
+        "timestampUpload": 1780794555,
+        "weekDay": 1,
+        "year": 2026
     }
 }
