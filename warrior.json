@@ -1,5 +1,5 @@
 {
-    "next": 1796155200,
+    "next": 1796241600,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38267,6 +38267,17 @@
             "worldRecord": 40778,
             "mapId": "4c09bf71-6861-4a24-9ce1-342e648263bb",
             "goldTime": 45000
+        },
+        {
+            "authorTime": 40268,
+            "date": "2026-12-01",
+            "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
+            "name": "$7FD$s$iRally Lagoon",
+            "reason": null,
+            "warriorTime": 40128,
+            "worldRecord": 39146,
+            "mapId": "fa5b84f9-4443-4b77-8cd4-e93a1d113829",
+            "goldTime": 43000
         }
     ],
     "Other": [
