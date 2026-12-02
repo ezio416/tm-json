@@ -49243,5 +49243,26 @@
         "timestampUpload": 1780794555,
         "weekDay": 1,
         "year": 2026
+    },
+    "mkbOnKw5WK4ik7oP41gxmpV6J7m": {
+        "author": "0011d4b9-a323-474d-9fe2-92cb38b9fd05",
+        "authorTime": 47928,
+        "bronzeTime": 72000,
+        "campaignId": 166664,
+        "goldTime": 51000,
+        "mapId": "b9fbdf54-cfd5-4fba-921a-e508e31b1f0a",
+        "mapUid": "mkbOnKw5WK4ik7oP41gxmpV6J7m",
+        "month": 12,
+        "monthDay": 2,
+        "name": "$BCD$s$iLost in the Echo $gft' votisx",
+        "number": 2346,
+        "seasonUid": "6156a2a0-1a16-4ce4-b00a-80905f88f163",
+        "silverTime": 58000,
+        "submitter": "0011d4b9-a323-474d-9fe2-92cb38b9fd05",
+        "timestampEnd": 1796320800,
+        "timestampStart": 1796234400,
+        "timestampUpload": 1794926703,
+        "weekDay": 2,
+        "year": 2026
     }
 }
