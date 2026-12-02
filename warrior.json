@@ -1,5 +1,5 @@
 {
-    "next": 1796241600,
+    "next": 1796328000,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38278,6 +38278,17 @@
             "worldRecord": 39146,
             "mapId": "fa5b84f9-4443-4b77-8cd4-e93a1d113829",
             "goldTime": 43000
+        },
+        {
+            "authorTime": 47928,
+            "date": "2026-12-02",
+            "mapUid": "mkbOnKw5WK4ik7oP41gxmpV6J7m",
+            "name": "$BCD$s$iLost in the Echo $gft' votisx",
+            "reason": null,
+            "warriorTime": 47849,
+            "worldRecord": 47292,
+            "mapId": "b9fbdf54-cfd5-4fba-921a-e508e31b1f0a",
+            "goldTime": 51000
         }
     ],
     "Other": [
