@@ -49264,5 +49264,26 @@
         "timestampUpload": 1794926703,
         "weekDay": 2,
         "year": 2026
+    },
+    "ys9j90gLDiNTTFACqqE5_0NdUoj": {
+        "author": "aaae15ed-ab4d-4292-ab70-48b0b3d75517",
+        "authorTime": 50974,
+        "bronzeTime": 77000,
+        "campaignId": 166780,
+        "goldTime": 55000,
+        "mapId": "bb7cf7eb-25cf-4b62-a1d9-d0b31d8adc05",
+        "mapUid": "ys9j90gLDiNTTFACqqE5_0NdUoj",
+        "month": 12,
+        "monthDay": 3,
+        "name": "TACHELES ft' huebsch_af",
+        "number": 2347,
+        "seasonUid": "f2508ffc-7c3c-4056-ab53-e42aba9bd170",
+        "silverTime": 62000,
+        "submitter": "aaae15ed-ab4d-4292-ab70-48b0b3d75517",
+        "timestampEnd": 1796407200,
+        "timestampStart": 1796320800,
+        "timestampUpload": 1793312982,
+        "weekDay": 3,
+        "year": 2026
     }
 }
