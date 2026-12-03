@@ -1,5 +1,5 @@
 {
-    "next": 1796328000,
+    "next": 1796414400,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38289,6 +38289,17 @@
             "worldRecord": 47292,
             "mapId": "b9fbdf54-cfd5-4fba-921a-e508e31b1f0a",
             "goldTime": 51000
+        },
+        {
+            "authorTime": 50974,
+            "date": "2026-12-03",
+            "mapUid": "ys9j90gLDiNTTFACqqE5_0NdUoj",
+            "name": "TACHELES ft' huebsch_af",
+            "reason": null,
+            "warriorTime": 50896,
+            "worldRecord": 50345,
+            "mapId": "bb7cf7eb-25cf-4b62-a1d9-d0b31d8adc05",
+            "goldTime": 55000
         }
     ],
     "Other": [
