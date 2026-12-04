@@ -35359,7 +35359,7 @@
         "submitter": "19ee8fab-df92-4bcd-8680-d9f6f3440b43",
         "timestampEnd": 1739124000,
         "timestampStart": 1739037600,
-        "timestampUpload": 1736737336,
+        "timestampUpload": 1796333183,
         "weekDay": 5,
         "year": 2025
     },
@@ -49284,6 +49284,27 @@
         "timestampStart": 1796320800,
         "timestampUpload": 1793312982,
         "weekDay": 3,
+        "year": 2026
+    },
+    "m9fInIGgv6iMhUkedAd0ikM9pr9": {
+        "author": "64d79ca9-8020-4a45-9fc2-fb787663825e",
+        "authorTime": 45554,
+        "bronzeTime": 83000,
+        "campaignId": 166781,
+        "goldTime": 49000,
+        "mapId": "af010a59-81ea-4236-a760-8fdcead446f0",
+        "mapUid": "m9fInIGgv6iMhUkedAd0ikM9pr9",
+        "month": 12,
+        "monthDay": 4,
+        "name": "$i$s$0C0Mind into Matter",
+        "number": 2348,
+        "seasonUid": "5e2d9989-ca8a-4859-988f-b74ca24acd0d",
+        "silverTime": 67000,
+        "submitter": "64d79ca9-8020-4a45-9fc2-fb787663825e",
+        "timestampEnd": 1796493600,
+        "timestampStart": 1796407200,
+        "timestampUpload": 1795545786,
+        "weekDay": 4,
         "year": 2026
     }
 }
