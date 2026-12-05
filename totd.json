@@ -25699,7 +25699,7 @@
         "submitter": "f2ae9894-eb9a-496d-a408-caabc4e37a81",
         "timestampEnd": 1699380000,
         "timestampStart": 1699293600,
-        "timestampUpload": 1778253251,
+        "timestampUpload": 1796488105,
         "weekDay": 0,
         "year": 2023
     },
@@ -49305,6 +49305,27 @@
         "timestampStart": 1796407200,
         "timestampUpload": 1795545786,
         "weekDay": 4,
+        "year": 2026
+    },
+    "yNOqsFyWomWku3toDsx0Z73Irb8": {
+        "author": "77e81508-8431-42a3-941a-d77a809675c7",
+        "authorTime": 44705,
+        "bronzeTime": 68000,
+        "campaignId": 166919,
+        "goldTime": 48000,
+        "mapId": "193f4e78-b054-4734-b473-83c3c8e77941",
+        "mapUid": "yNOqsFyWomWku3toDsx0Z73Irb8",
+        "month": 12,
+        "monthDay": 5,
+        "name": "Vespertine ft' votisx",
+        "number": 2349,
+        "seasonUid": "aa35a54a-5e2d-4396-95f0-4ee1cf6d5455",
+        "silverTime": 54000,
+        "submitter": "77e81508-8431-42a3-941a-d77a809675c7",
+        "timestampEnd": 1796580000,
+        "timestampStart": 1796493600,
+        "timestampUpload": 1794670931,
+        "weekDay": 5,
         "year": 2026
     }
 }
