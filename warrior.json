@@ -1,5 +1,5 @@
 {
-    "next": 1796587200,
+    "next": 1796673600,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38322,6 +38322,17 @@
             "worldRecord": 43892,
             "mapId": "193f4e78-b054-4734-b473-83c3c8e77941",
             "goldTime": 48000
+        },
+        {
+            "authorTime": 38628,
+            "date": "2026-12-06",
+            "mapUid": "pJ4uxJIU2bTObSFoiqrXHazIth3",
+            "name": "Scrooge\u2019s Ghosts",
+            "reason": null,
+            "warriorTime": 38327,
+            "worldRecord": 36220,
+            "mapId": "f402f620-d02c-40c4-8dcc-990f1a592691",
+            "goldTime": 41000
         }
     ],
     "Other": [
