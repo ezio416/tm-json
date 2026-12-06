@@ -988,5 +988,27 @@
         "timestampUpload": 1785619089,
         "week": 49,
         "year": 2026
+    },
+    "dHpY16BF9PrxpPseTHUdJn2L3x8": {
+        "author": "44a9c1a6-2cfe-486b-8cb5-6d16906ef3ab",
+        "authorTime": 714063,
+        "bronzeTime": 1072000,
+        "campaignId": 166922,
+        "goldTime": 757000,
+        "mapId": "45ea62a8-e7a6-4400-9b0f-5dc5fc9c1ea7",
+        "mapIndex": 0,
+        "mapUid": "dHpY16BF9PrxpPseTHUdJn2L3x8",
+        "name": "G - $0FFChilled $F0FSakuras",
+        "number": 50,
+        "seasonUid": "ad894259-2b76-4fb0-b025-29e3d6c87963",
+        "silverTime": 857000,
+        "submitter": "44a9c1a6-2cfe-486b-8cb5-6d16906ef3ab",
+        "timestampEdition": 1796378017,
+        "timestampEnd": 1797181200,
+        "timestampRankingSent": 0,
+        "timestampStart": 1796576400,
+        "timestampUpload": 1795904593,
+        "week": 50,
+        "year": 2026
     }
 }
