@@ -49327,5 +49327,26 @@
         "timestampUpload": 1794670931,
         "weekDay": 5,
         "year": 2026
+    },
+    "pJ4uxJIU2bTObSFoiqrXHazIth3": {
+        "author": "31dd51fd-961f-496d-ac64-1758fa8545c0",
+        "authorTime": 38628,
+        "bronzeTime": 58000,
+        "campaignId": 166921,
+        "goldTime": 41000,
+        "mapId": "f402f620-d02c-40c4-8dcc-990f1a592691",
+        "mapUid": "pJ4uxJIU2bTObSFoiqrXHazIth3",
+        "month": 12,
+        "monthDay": 6,
+        "name": "Scrooge\u2019s Ghosts",
+        "number": 2350,
+        "seasonUid": "06fce578-30ff-4dee-8487-70a014f4ad4c",
+        "silverTime": 47000,
+        "submitter": "31dd51fd-961f-496d-ac64-1758fa8545c0",
+        "timestampEnd": 1796666400,
+        "timestampStart": 1796580000,
+        "timestampUpload": 1794092813,
+        "weekDay": 6,
+        "year": 2026
     }
 }
