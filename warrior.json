@@ -1,5 +1,5 @@
 {
-    "next": 1796673600,
+    "next": 1796749200,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38333,6 +38333,17 @@
             "worldRecord": 36220,
             "mapId": "f402f620-d02c-40c4-8dcc-990f1a592691",
             "goldTime": 41000
+        },
+        {
+            "authorTime": 42500,
+            "date": "2026-12-07",
+            "mapUid": "yGezftFTFEx46_vMNgYueItfbSb",
+            "name": "$6fe$iPolar $fffIsle $6feft' $fffPrizzly",
+            "reason": null,
+            "warriorTime": 42312,
+            "worldRecord": 40992,
+            "mapId": "de8ba92f-034a-4395-9ba7-9a2f365855e0",
+            "goldTime": 46000
         }
     ],
     "Other": [
