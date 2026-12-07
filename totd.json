@@ -49348,5 +49348,26 @@
         "timestampUpload": 1794092813,
         "weekDay": 6,
         "year": 2026
+    },
+    "yGezftFTFEx46_vMNgYueItfbSb": {
+        "author": "6c51c127-a155-4d8b-8172-4508e5aec8e4",
+        "authorTime": 42500,
+        "bronzeTime": 64000,
+        "campaignId": 166920,
+        "goldTime": 46000,
+        "mapId": "de8ba92f-034a-4395-9ba7-9a2f365855e0",
+        "mapUid": "yGezftFTFEx46_vMNgYueItfbSb",
+        "month": 12,
+        "monthDay": 7,
+        "name": "$6fe$iPolar $fffIsle $6feft' $fffPrizzly",
+        "number": 2351,
+        "seasonUid": "beeee8ec-4427-49cc-9a46-4e348acc8241",
+        "silverTime": 52000,
+        "submitter": "6c51c127-a155-4d8b-8172-4508e5aec8e4",
+        "timestampEnd": 1796752800,
+        "timestampStart": 1796666400,
+        "timestampUpload": 1794938211,
+        "weekDay": 0,
+        "year": 2026
     }
 }
