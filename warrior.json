@@ -1,5 +1,5 @@
 {
-    "next": 1796760000,
+    "next": 1796846400,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38357,6 +38357,17 @@
             "worldRecord": 40992,
             "mapId": "de8ba92f-034a-4395-9ba7-9a2f365855e0",
             "goldTime": 46000
+        },
+        {
+            "authorTime": 47285,
+            "date": "2026-12-08",
+            "mapUid": "BT0TpXvMCfqcnsr7C0aJ2q5hEWg",
+            "name": "$o$i$AF0 Rebellio",
+            "reason": null,
+            "warriorTime": 47195,
+            "worldRecord": 46561,
+            "mapId": "b971ee29-9cc8-47a0-9c9a-1d1d7890b75d",
+            "goldTime": 51000
         }
     ],
     "Other": [
