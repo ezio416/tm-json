@@ -1,5 +1,5 @@
 {
-    "next": 1796749200,
+    "next": 1796760000,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -647,6 +647,19 @@
             "goldTime": 479000,
             "campaignId": 166385,
             "week": 49
+        },
+        {
+            "authorTime": 714063,
+            "mapUid": "dHpY16BF9PrxpPseTHUdJn2L3x8",
+            "name": "G - $0FFChilled $F0FSakuras",
+            "number": 50,
+            "reason": null,
+            "warriorTime": 687425,
+            "worldRecord": 643026,
+            "mapId": "45ea62a8-e7a6-4400-9b0f-5dc5fc9c1ea7",
+            "goldTime": 757000,
+            "campaignId": 166922,
+            "week": 50
         }
     ],
     "Seasonal": [
