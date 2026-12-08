@@ -49369,5 +49369,26 @@
         "timestampUpload": 1794938211,
         "weekDay": 0,
         "year": 2026
+    },
+    "BT0TpXvMCfqcnsr7C0aJ2q5hEWg": {
+        "author": "abea35a1-34d9-42e0-8b45-572d20b8f2d7",
+        "authorTime": 47285,
+        "bronzeTime": 71000,
+        "campaignId": 167125,
+        "goldTime": 51000,
+        "mapId": "b971ee29-9cc8-47a0-9c9a-1d1d7890b75d",
+        "mapUid": "BT0TpXvMCfqcnsr7C0aJ2q5hEWg",
+        "month": 12,
+        "monthDay": 8,
+        "name": "$o$i$AF0 Rebellio",
+        "number": 2352,
+        "seasonUid": "c25304ba-f7f8-4760-ae14-cefa9e96a8ea",
+        "silverTime": 57000,
+        "submitter": "abea35a1-34d9-42e0-8b45-572d20b8f2d7",
+        "timestampEnd": 1796839200,
+        "timestampStart": 1796752800,
+        "timestampUpload": 1796492257,
+        "weekDay": 1,
+        "year": 2026
     }
 }
