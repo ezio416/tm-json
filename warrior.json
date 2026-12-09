@@ -1,5 +1,5 @@
 {
-    "next": 1796846400,
+    "next": 1796932800,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38368,6 +38368,17 @@
             "worldRecord": 46561,
             "mapId": "b971ee29-9cc8-47a0-9c9a-1d1d7890b75d",
             "goldTime": 51000
+        },
+        {
+            "authorTime": 56145,
+            "date": "2026-12-09",
+            "mapUid": "mwHgKmeqr0iMwiyBsNQHXsk1PVk",
+            "name": "$n$o$c00Trading Paint$g $FFFft' Oclavukixus",
+            "reason": null,
+            "warriorTime": 56020,
+            "worldRecord": 55141,
+            "mapId": "2c1e005f-5f9f-4648-b46e-92af79dac94a",
+            "goldTime": 60000
         }
     ],
     "Other": [
