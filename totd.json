@@ -49390,5 +49390,26 @@
         "timestampUpload": 1796492257,
         "weekDay": 1,
         "year": 2026
+    },
+    "mwHgKmeqr0iMwiyBsNQHXsk1PVk": {
+        "author": "5244711e-ff6b-4bec-9d6e-1343ceaaa803",
+        "authorTime": 56145,
+        "bronzeTime": 85000,
+        "campaignId": 167181,
+        "goldTime": 60000,
+        "mapId": "2c1e005f-5f9f-4648-b46e-92af79dac94a",
+        "mapUid": "mwHgKmeqr0iMwiyBsNQHXsk1PVk",
+        "month": 12,
+        "monthDay": 9,
+        "name": "$n$o$c00Trading Paint$g $FFFft' Oclavukixus",
+        "number": 2353,
+        "seasonUid": "5291e202-8eac-43e0-ad32-c05d1b94d54e",
+        "silverTime": 68000,
+        "submitter": "5244711e-ff6b-4bec-9d6e-1343ceaaa803",
+        "timestampEnd": 1796925600,
+        "timestampStart": 1796839200,
+        "timestampUpload": 1794332750,
+        "weekDay": 2,
+        "year": 2026
     }
 }
