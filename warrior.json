@@ -1,5 +1,5 @@
 {
-    "next": 1796932800,
+    "next": 1797019200,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38379,6 +38379,17 @@
             "worldRecord": 55141,
             "mapId": "2c1e005f-5f9f-4648-b46e-92af79dac94a",
             "goldTime": 60000
+        },
+        {
+            "authorTime": 51749,
+            "date": "2026-12-10",
+            "mapUid": "QvOxg3bUA_zmI3_o0B5vyTFaC71",
+            "name": "$930Salted $F92Caramel",
+            "reason": null,
+            "warriorTime": 51517,
+            "worldRecord": 49888,
+            "mapId": "8767b83f-9673-475f-8f2f-44f7c74fe232",
+            "goldTime": 55000
         }
     ],
     "Other": [
