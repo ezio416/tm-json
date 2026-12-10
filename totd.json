@@ -49408,8 +49408,29 @@
         "submitter": "5244711e-ff6b-4bec-9d6e-1343ceaaa803",
         "timestampEnd": 1796925600,
         "timestampStart": 1796839200,
-        "timestampUpload": 1794332750,
+        "timestampUpload": 1796846545,
         "weekDay": 2,
+        "year": 2026
+    },
+    "QvOxg3bUA_zmI3_o0B5vyTFaC71": {
+        "author": "109b6b62-8dc0-4808-9f9a-a3aedc33c0be",
+        "authorTime": 51749,
+        "bronzeTime": 78000,
+        "campaignId": 167293,
+        "goldTime": 55000,
+        "mapId": "8767b83f-9673-475f-8f2f-44f7c74fe232",
+        "mapUid": "QvOxg3bUA_zmI3_o0B5vyTFaC71",
+        "month": 12,
+        "monthDay": 10,
+        "name": "$930Salted $F92Caramel",
+        "number": 2354,
+        "seasonUid": "2968e905-a904-4bf9-874a-7e9aaae9a644",
+        "silverTime": 63000,
+        "submitter": "109b6b62-8dc0-4808-9f9a-a3aedc33c0be",
+        "timestampEnd": 1797012000,
+        "timestampStart": 1796925600,
+        "timestampUpload": 1796664696,
+        "weekDay": 3,
         "year": 2026
     }
 }
