@@ -49432,5 +49432,26 @@
         "timestampUpload": 1796664696,
         "weekDay": 3,
         "year": 2026
+    },
+    "jSPSNmjewqT6BAMT7FAlWTtJn04": {
+        "author": "59b7e6e2-92eb-4f82-9057-21c63989e061",
+        "authorTime": 41588,
+        "bronzeTime": 63000,
+        "campaignId": 167306,
+        "goldTime": 45000,
+        "mapId": "54114cc9-995c-47ff-a4af-a6777580f199",
+        "mapUid": "jSPSNmjewqT6BAMT7FAlWTtJn04",
+        "month": 12,
+        "monthDay": 11,
+        "name": "The Others",
+        "number": 2355,
+        "seasonUid": "f4cb62f2-11f2-4104-84db-e780c3e2c813",
+        "silverTime": 50000,
+        "submitter": "59b7e6e2-92eb-4f82-9057-21c63989e061",
+        "timestampEnd": 1797098400,
+        "timestampStart": 1797012000,
+        "timestampUpload": 1756503247,
+        "weekDay": 4,
+        "year": 2026
     }
 }
