@@ -1,5 +1,5 @@
 {
-    "next": 1797019200,
+    "next": 1797105600,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38390,6 +38390,17 @@
             "worldRecord": 49888,
             "mapId": "8767b83f-9673-475f-8f2f-44f7c74fe232",
             "goldTime": 55000
+        },
+        {
+            "authorTime": 41588,
+            "date": "2026-12-11",
+            "mapUid": "jSPSNmjewqT6BAMT7FAlWTtJn04",
+            "name": "The Others",
+            "reason": null,
+            "warriorTime": 41201,
+            "worldRecord": 38488,
+            "mapId": "54114cc9-995c-47ff-a4af-a6777580f199",
+            "goldTime": 45000
         }
     ],
     "Other": [
