@@ -49453,5 +49453,26 @@
         "timestampUpload": 1756503247,
         "weekDay": 4,
         "year": 2026
+    },
+    "VfUJQJliTuSfwooheDUupt3Kyk4": {
+        "author": "75da49be-c3d1-496c-a9c3-8d76e40dc95a",
+        "authorTime": 47378,
+        "bronzeTime": 72000,
+        "campaignId": 167457,
+        "goldTime": 51000,
+        "mapId": "6f0792e1-09bb-4c12-99fa-498c2dc399b3",
+        "mapUid": "VfUJQJliTuSfwooheDUupt3Kyk4",
+        "month": 12,
+        "monthDay": 12,
+        "name": "$669Gottloser Drip $zfeat BrenTM",
+        "number": 2356,
+        "seasonUid": "df1aa73d-7317-45b1-96ed-8085ca65e0d4",
+        "silverTime": 57000,
+        "submitter": "75da49be-c3d1-496c-a9c3-8d76e40dc95a",
+        "timestampEnd": 1797184800,
+        "timestampStart": 1797098400,
+        "timestampUpload": 1797006592,
+        "weekDay": 5,
+        "year": 2026
     }
 }
