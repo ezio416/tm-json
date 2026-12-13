@@ -1010,5 +1010,27 @@
         "timestampUpload": 1795904593,
         "week": 50,
         "year": 2026
+    },
+    "Ml85Ok2_QYoLbvVs7Nx2wg99O29": {
+        "author": "97ce073f-04c1-4c05-97bd-c3f2602adb66",
+        "authorTime": 527108,
+        "bronzeTime": 791000,
+        "campaignId": 167460,
+        "goldTime": 559000,
+        "mapId": "ff8921b2-8edb-4188-afef-5ac4089d034c",
+        "mapIndex": 0,
+        "mapUid": "Ml85Ok2_QYoLbvVs7Nx2wg99O29",
+        "name": "G - Evergreen Supreme",
+        "number": 51,
+        "seasonUid": "feddffa2-445f-4821-9b0c-8445c3d2270c",
+        "silverTime": 633000,
+        "submitter": "97ce073f-04c1-4c05-97bd-c3f2602adb66",
+        "timestampEdition": 1797017346,
+        "timestampEnd": 1797786000,
+        "timestampRankingSent": 0,
+        "timestampStart": 1797181200,
+        "timestampUpload": 1771969547,
+        "week": 51,
+        "year": 2026
     }
 }
