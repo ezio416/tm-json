@@ -49495,5 +49495,26 @@
         "timestampUpload": 1797010407,
         "weekDay": 6,
         "year": 2026
+    },
+    "22T_22MfQjYuORe3OhlVQG0aU25": {
+        "author": "eba667ab-bb2d-421b-ab7c-e98ad72f4abb",
+        "authorTime": 50998,
+        "bronzeTime": 77000,
+        "campaignId": 167458,
+        "goldTime": 55000,
+        "mapId": "cca48f4e-63a1-4847-a025-672884c162c0",
+        "mapUid": "22T_22MfQjYuORe3OhlVQG0aU25",
+        "month": 12,
+        "monthDay": 14,
+        "name": "$i$o$F99O$F98wl$FA7s $FA6i$FA5n $FB4th$FB3e$FB2 M$FC1os$FC0s",
+        "number": 2358,
+        "seasonUid": "2aaf31e1-56a7-4d4c-a038-b319a40b6c0c",
+        "silverTime": 62000,
+        "submitter": "eba667ab-bb2d-421b-ab7c-e98ad72f4abb",
+        "timestampEnd": 1797357600,
+        "timestampStart": 1797271200,
+        "timestampUpload": 1796232241,
+        "weekDay": 0,
+        "year": 2026
     }
 }
