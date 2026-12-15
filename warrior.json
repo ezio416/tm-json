@@ -1,5 +1,5 @@
 {
-    "next": 1797354000,
+    "next": 1797364800,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -660,6 +660,19 @@
             "goldTime": 757000,
             "campaignId": 166922,
             "week": 50
+        },
+        {
+            "authorTime": 527108,
+            "mapUid": "Ml85Ok2_QYoLbvVs7Nx2wg99O29",
+            "name": "G - Evergreen Supreme",
+            "number": 51,
+            "reason": null,
+            "warriorTime": 506847,
+            "worldRecord": 473078,
+            "mapId": "ff8921b2-8edb-4188-afef-5ac4089d034c",
+            "goldTime": 559000,
+            "campaignId": 167460,
+            "week": 51
         }
     ],
     "Seasonal": [
