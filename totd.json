@@ -49537,5 +49537,26 @@
         "timestampUpload": 1796866859,
         "weekDay": 1,
         "year": 2026
+    },
+    "M_yL93rwXsSkpRSarVIJ4VjdcKm": {
+        "author": "32269ea2-cfed-4fc9-b69a-161833d3f652",
+        "authorTime": 43395,
+        "bronzeTime": 66000,
+        "campaignId": 167745,
+        "goldTime": 46000,
+        "mapId": "d6ca7272-7869-4a23-9928-51958b0729dd",
+        "mapUid": "M_yL93rwXsSkpRSarVIJ4VjdcKm",
+        "month": 12,
+        "monthDay": 16,
+        "name": "$zACP#16 - $o$F44Ho-ho-hold my $FFFCone! $zft' Tag666",
+        "number": 2360,
+        "seasonUid": "3e64acd1-e663-46d9-af4b-1ea1ed94c1e6",
+        "silverTime": 53000,
+        "submitter": "32269ea2-cfed-4fc9-b69a-161833d3f652",
+        "timestampEnd": 1797530400,
+        "timestampStart": 1797444000,
+        "timestampUpload": 1797442477,
+        "weekDay": 2,
+        "year": 2026
     }
 }
