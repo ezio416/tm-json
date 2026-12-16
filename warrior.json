@@ -1,5 +1,5 @@
 {
-    "next": 1797451200,
+    "next": 1797537600,
     "indices": {
         "0-0": 0,
         "150-55779": 1,
@@ -38458,6 +38458,17 @@
             "worldRecord": 42925,
             "mapId": "6c6950c8-1799-4402-bf53-46cdcd928d6c",
             "goldTime": 47000
+        },
+        {
+            "authorTime": 43395,
+            "date": "2026-12-16",
+            "mapUid": "M_yL93rwXsSkpRSarVIJ4VjdcKm",
+            "name": "$zACP#16 - $o$F44Ho-ho-hold my $FFFCone! $zft' Tag666",
+            "reason": null,
+            "warriorTime": 43342,
+            "worldRecord": 42965,
+            "mapId": "d6ca7272-7869-4a23-9928-51958b0729dd",
+            "goldTime": 46000
         }
     ],
     "Other": [
