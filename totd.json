@@ -49579,5 +49579,26 @@
         "timestampUpload": 1795633247,
         "weekDay": 3,
         "year": 2026
+    },
+    "DeJxHVwrr7EhhhObMECur0Bs6Na": {
+        "author": "6808faf2-805e-4ef2-9853-4dac1a6a970d",
+        "authorTime": 54108,
+        "bronzeTime": 82000,
+        "campaignId": 167846,
+        "goldTime": 58000,
+        "mapId": "1d9e372e-0ab3-422b-b57d-bdb3ab57da7a",
+        "mapUid": "DeJxHVwrr7EhhhObMECur0Bs6Na",
+        "month": 12,
+        "monthDay": 18,
+        "name": "Mistletoe Mirage [CE]",
+        "number": 2362,
+        "seasonUid": "f8297688-950a-4bab-8e2c-64e9bf04ee2a",
+        "silverTime": 65000,
+        "submitter": "6808faf2-805e-4ef2-9853-4dac1a6a970d",
+        "timestampEnd": 1797703200,
+        "timestampStart": 1797616800,
+        "timestampUpload": 1795569473,
+        "weekDay": 4,
+        "year": 2026
     }
 }
