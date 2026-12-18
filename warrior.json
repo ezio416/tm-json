@@ -1,5 +1,5 @@
 {
-    "next": 1797624000,
+    "next": 1797710400,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38481,6 +38481,17 @@
             "worldRecord": 42117,
             "mapId": "d9a22f9c-fca0-4086-8e0a-839b959438a2",
             "goldTime": 47000
+        },
+        {
+            "authorTime": 54108,
+            "date": "2026-12-18",
+            "mapUid": "DeJxHVwrr7EhhhObMECur0Bs6Na",
+            "name": "Mistletoe Mirage [CE]",
+            "reason": null,
+            "warriorTime": 53893,
+            "worldRecord": 52384,
+            "mapId": "1d9e372e-0ab3-422b-b57d-bdb3ab57da7a",
+            "goldTime": 58000
         }
     ],
     "Other": [
