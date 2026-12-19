@@ -49600,5 +49600,26 @@
         "timestampUpload": 1795569473,
         "weekDay": 4,
         "year": 2026
+    },
+    "lfdovGPLKxKfKqjiM9s8jaYr_Bi": {
+        "author": "04b4ea70-4c47-44bb-8fe6-45b2b255f75f",
+        "authorTime": 54384,
+        "bronzeTime": 82000,
+        "campaignId": 167988,
+        "goldTime": 58000,
+        "mapId": "0ef54e0e-2c3c-4a44-aad5-c41b95fcb6ae",
+        "mapUid": "lfdovGPLKxKfKqjiM9s8jaYr_Bi",
+        "month": 12,
+        "monthDay": 19,
+        "name": "A Moment Apart",
+        "number": 2363,
+        "seasonUid": "77a51dd1-752d-4503-aae1-00087c3a20d9",
+        "silverTime": 66000,
+        "submitter": "04b4ea70-4c47-44bb-8fe6-45b2b255f75f",
+        "timestampEnd": 1797789600,
+        "timestampStart": 1797703200,
+        "timestampUpload": 1796871221,
+        "weekDay": 5,
+        "year": 2026
     }
 }
