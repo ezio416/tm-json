@@ -1,5 +1,5 @@
 {
-    "next": 1797710400,
+    "next": 1797796800,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38491,6 +38491,17 @@
             "warriorTime": 53893,
             "worldRecord": 52384,
             "mapId": "1d9e372e-0ab3-422b-b57d-bdb3ab57da7a",
+            "goldTime": 58000
+        },
+        {
+            "authorTime": 54384,
+            "date": "2026-12-19",
+            "mapUid": "lfdovGPLKxKfKqjiM9s8jaYr_Bi",
+            "name": "A Moment Apart",
+            "reason": null,
+            "warriorTime": 54313,
+            "worldRecord": 53814,
+            "mapId": "0ef54e0e-2c3c-4a44-aad5-c41b95fcb6ae",
             "goldTime": 58000
         }
     ],
