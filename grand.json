@@ -1032,5 +1032,27 @@
         "timestampUpload": 1771969547,
         "week": 51,
         "year": 2026
+    },
+    "DP7dr8sCHVSe1AyOXxLHZaEaMVm": {
+        "author": "cfa451b2-a8a6-4377-9060-03d431b22082",
+        "authorTime": 500418,
+        "bronzeTime": 751000,
+        "campaignId": 167986,
+        "goldTime": 531000,
+        "mapId": "0fd129eb-7efb-4f3d-bafb-ad3893394229",
+        "mapIndex": 0,
+        "mapUid": "DP7dr8sCHVSe1AyOXxLHZaEaMVm",
+        "name": "G -$280 Lawnmower$z ft Mcwiki",
+        "number": 52,
+        "seasonUid": "50f30508-7e97-4ffc-85dc-329679ed0dce",
+        "silverTime": 601000,
+        "submitter": "cfa451b2-a8a6-4377-9060-03d431b22082",
+        "timestampEdition": 1797588536,
+        "timestampEnd": 1798390800,
+        "timestampRankingSent": 0,
+        "timestampStart": 1797786000,
+        "timestampUpload": 1797439063,
+        "week": 52,
+        "year": 2026
     }
 }
