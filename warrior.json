@@ -1,5 +1,5 @@
 {
-    "next": 1797883200,
+    "next": 1797958800,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38514,6 +38514,17 @@
             "worldRecord": 34351,
             "mapId": "eb897512-2714-48d9-82d5-a3f51fe7769f",
             "goldTime": 38000
+        },
+        {
+            "authorTime": 51353,
+            "date": "2026-12-21",
+            "mapUid": "2ym1wIvJxw6LpyvtoOwYEMGyyw7",
+            "name": "$s$i$n$CCALeave Out All The Rest",
+            "reason": null,
+            "warriorTime": 51286,
+            "worldRecord": 50817,
+            "mapId": "32969356-c7a2-4572-9085-497bcc7131b4",
+            "goldTime": 55000
         }
     ],
     "Other": [
