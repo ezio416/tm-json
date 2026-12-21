@@ -41197,7 +41197,7 @@
         "submitter": "c2e7ac07-8cae-4006-8bef-84d9485c7eaf",
         "timestampEnd": 1763143200,
         "timestampStart": 1763056800,
-        "timestampUpload": 1760206372,
+        "timestampUpload": 1797792049,
         "weekDay": 3,
         "year": 2025
     },
@@ -49641,6 +49641,27 @@
         "timestampStart": 1797789600,
         "timestampUpload": 1797022408,
         "weekDay": 6,
+        "year": 2026
+    },
+    "2ym1wIvJxw6LpyvtoOwYEMGyyw7": {
+        "author": "c2aaa990-1091-47d5-8aff-870bbb760ea7",
+        "authorTime": 51353,
+        "bronzeTime": 78000,
+        "campaignId": 167990,
+        "goldTime": 55000,
+        "mapId": "32969356-c7a2-4572-9085-497bcc7131b4",
+        "mapUid": "2ym1wIvJxw6LpyvtoOwYEMGyyw7",
+        "month": 12,
+        "monthDay": 21,
+        "name": "$s$i$n$CCALeave Out All The Rest",
+        "number": 2365,
+        "seasonUid": "210f9b99-272c-4d05-b23a-fcc1c2273caf",
+        "silverTime": 62000,
+        "submitter": "c2aaa990-1091-47d5-8aff-870bbb760ea7",
+        "timestampEnd": 1797962400,
+        "timestampStart": 1797876000,
+        "timestampUpload": 1796774492,
+        "weekDay": 0,
         "year": 2026
     }
 }
