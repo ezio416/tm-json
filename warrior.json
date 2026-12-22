@@ -1,5 +1,5 @@
 {
-    "next": 1797958800,
+    "next": 1797969600,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -674,6 +674,19 @@
             "goldTime": 559000,
             "campaignId": 167460,
             "week": 51
+        },
+        {
+            "authorTime": 500418,
+            "mapUid": "DP7dr8sCHVSe1AyOXxLHZaEaMVm",
+            "name": "G -$280 Lawnmower$z ft Mcwiki",
+            "number": 52,
+            "reason": null,
+            "warriorTime": 459543,
+            "worldRecord": 391416,
+            "mapId": "0fd129eb-7efb-4f3d-bafb-ad3893394229",
+            "goldTime": 531000,
+            "campaignId": 167986,
+            "week": 52
         }
     ],
     "Seasonal": [
