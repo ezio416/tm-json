@@ -34036,7 +34036,7 @@
         "submitter": "a07f01cd-afb0-4230-9c13-868c1ede28a3",
         "timestampEnd": 1733680800,
         "timestampStart": 1733594400,
-        "timestampUpload": 1779254114,
+        "timestampUpload": 1797926521,
         "weekDay": 5,
         "year": 2024
     },
@@ -44809,7 +44809,7 @@
         "submitter": "a07f01cd-afb0-4230-9c13-868c1ede28a3",
         "timestampEnd": 1778000400,
         "timestampStart": 1777914000,
-        "timestampUpload": 1779254115,
+        "timestampUpload": 1797926522,
         "weekDay": 0,
         "year": 2026
     },
@@ -49662,6 +49662,27 @@
         "timestampStart": 1797876000,
         "timestampUpload": 1796774492,
         "weekDay": 0,
+        "year": 2026
+    },
+    "4js5tldVlh5s9VyXRj7MvHX9pcj": {
+        "author": "824319ed-a1e6-4b81-8720-0953eb815f3f",
+        "authorTime": 40917,
+        "bronzeTime": 62000,
+        "campaignId": 168158,
+        "goldTime": 44000,
+        "mapId": "b5e65cf2-4305-494a-b87f-357033edbf69",
+        "mapUid": "4js5tldVlh5s9VyXRj7MvHX9pcj",
+        "month": 12,
+        "monthDay": 22,
+        "name": "$z$s$7DFWinter $FFFSolstice $FF0(CE)",
+        "number": 2366,
+        "seasonUid": "d98b90c6-3ca6-4dfe-9043-bcaf7757b026",
+        "silverTime": 50000,
+        "submitter": "824319ed-a1e6-4b81-8720-0953eb815f3f",
+        "timestampEnd": 1798048800,
+        "timestampStart": 1797962400,
+        "timestampUpload": 1797623402,
+        "weekDay": 1,
         "year": 2026
     }
 }
