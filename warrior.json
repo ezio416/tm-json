@@ -1,5 +1,5 @@
 {
-    "next": 1797969600,
+    "next": 1798056000,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38538,6 +38538,17 @@
             "worldRecord": 50817,
             "mapId": "32969356-c7a2-4572-9085-497bcc7131b4",
             "goldTime": 55000
+        },
+        {
+            "authorTime": 40917,
+            "date": "2026-12-22",
+            "mapUid": "4js5tldVlh5s9VyXRj7MvHX9pcj",
+            "name": "$z$s$7DFWinter $FFFSolstice $FF0(CE)",
+            "reason": null,
+            "warriorTime": 40620,
+            "worldRecord": 38535,
+            "mapId": "b5e65cf2-4305-494a-b87f-357033edbf69",
+            "goldTime": 44000
         }
     ],
     "Other": [
