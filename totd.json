@@ -49681,8 +49681,29 @@
         "submitter": "824319ed-a1e6-4b81-8720-0953eb815f3f",
         "timestampEnd": 1798048800,
         "timestampStart": 1797962400,
-        "timestampUpload": 1797623402,
+        "timestampUpload": 1797965689,
         "weekDay": 1,
+        "year": 2026
+    },
+    "0jLAGCot_P0daJDAG1D2UhvSbQ1": {
+        "author": "6e4dcf7a-6122-4f2f-8a3c-9428ef26db41",
+        "authorTime": 42278,
+        "bronzeTime": 83000,
+        "campaignId": 168459,
+        "goldTime": 45000,
+        "mapId": "45e3b84b-1d65-452f-99d3-37ad0a2d690f",
+        "mapUid": "0jLAGCot_P0daJDAG1D2UhvSbQ1",
+        "month": 12,
+        "monthDay": 23,
+        "name": "$s$fffPing\u00fcino $06cft' PPH",
+        "number": 2367,
+        "seasonUid": "5c496058-b55d-47d5-9e73-65441793c13f",
+        "silverTime": 51000,
+        "submitter": "6e4dcf7a-6122-4f2f-8a3c-9428ef26db41",
+        "timestampEnd": 1798135200,
+        "timestampStart": 1798048800,
+        "timestampUpload": 1797592604,
+        "weekDay": 2,
         "year": 2026
     }
 }
