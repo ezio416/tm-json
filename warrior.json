@@ -1,5 +1,5 @@
 {
-    "next": 1798056000,
+    "next": 1798142400,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38549,6 +38549,17 @@
             "worldRecord": 38535,
             "mapId": "b5e65cf2-4305-494a-b87f-357033edbf69",
             "goldTime": 44000
+        },
+        {
+            "authorTime": 42278,
+            "date": "2026-12-23",
+            "mapUid": "0jLAGCot_P0daJDAG1D2UhvSbQ1",
+            "name": "$s$fffPing\u00fcino $06cft' PPH",
+            "reason": null,
+            "warriorTime": 42186,
+            "worldRecord": 41538,
+            "mapId": "45e3b84b-1d65-452f-99d3-37ad0a2d690f",
+            "goldTime": 45000
         }
     ],
     "Other": [
