@@ -43276,7 +43276,7 @@
         "submitter": "cb747c0d-dad7-42f2-b900-ca9efb284c86",
         "timestampEnd": 1771696800,
         "timestampStart": 1771610400,
-        "timestampUpload": 1770073718,
+        "timestampUpload": 1798056641,
         "weekDay": 4,
         "year": 2026
     },
@@ -44326,7 +44326,7 @@
         "submitter": "cb747c0d-dad7-42f2-b900-ca9efb284c86",
         "timestampEnd": 1776013200,
         "timestampStart": 1775926800,
-        "timestampUpload": 1775947420,
+        "timestampUpload": 1798056641,
         "weekDay": 5,
         "year": 2026
     },
@@ -45460,7 +45460,7 @@
         "submitter": "cb747c0d-dad7-42f2-b900-ca9efb284c86",
         "timestampEnd": 1780678800,
         "timestampStart": 1780592400,
-        "timestampUpload": 1780179736,
+        "timestampUpload": 1798089667,
         "weekDay": 3,
         "year": 2026
     },
@@ -49704,6 +49704,27 @@
         "timestampStart": 1798048800,
         "timestampUpload": 1797592604,
         "weekDay": 2,
+        "year": 2026
+    },
+    "MF6mMZ9IiQl0pj70NGuIwiU2jK8": {
+        "author": "0011d4b9-a323-474d-9fe2-92cb38b9fd05",
+        "authorTime": 49144,
+        "bronzeTime": 74000,
+        "campaignId": 168157,
+        "goldTime": 53000,
+        "mapId": "b5ecef1b-26c9-4f9c-bd2f-7ddd9c6e6915",
+        "mapUid": "MF6mMZ9IiQl0pj70NGuIwiU2jK8",
+        "month": 12,
+        "monthDay": 24,
+        "name": "$fffAC$f00P$fff#24 - BAKED $f00ft'$fff Ealipse",
+        "number": 2368,
+        "seasonUid": "7855c183-d7d8-4f9c-a302-4a4d0415031c",
+        "silverTime": 59000,
+        "submitter": "0011d4b9-a323-474d-9fe2-92cb38b9fd05",
+        "timestampEnd": 1798221600,
+        "timestampStart": 1798135200,
+        "timestampUpload": 1797710533,
+        "weekDay": 3,
         "year": 2026
     }
 }
