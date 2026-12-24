@@ -1,5 +1,5 @@
 {
-    "next": 1798142400,
+    "next": 1798228800,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38560,6 +38560,17 @@
             "worldRecord": 41538,
             "mapId": "45e3b84b-1d65-452f-99d3-37ad0a2d690f",
             "goldTime": 45000
+        },
+        {
+            "authorTime": 49144,
+            "date": "2026-12-24",
+            "mapUid": "MF6mMZ9IiQl0pj70NGuIwiU2jK8",
+            "name": "$fffAC$f00P$fff#24 - BAKED $f00ft'$fff Ealipse",
+            "reason": null,
+            "warriorTime": 49045,
+            "worldRecord": 48352,
+            "mapId": "b5ecef1b-26c9-4f9c-bd2f-7ddd9c6e6915",
+            "goldTime": 53000
         }
     ],
     "Other": [
