@@ -1,5 +1,5 @@
 {
-    "next": 1798228800,
+    "next": 1798315200,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38571,6 +38571,17 @@
             "worldRecord": 48352,
             "mapId": "b5ecef1b-26c9-4f9c-bd2f-7ddd9c6e6915",
             "goldTime": 53000
+        },
+        {
+            "authorTime": 45798,
+            "date": "2026-12-25",
+            "mapUid": "6gFDoj9I04y1n_gC93gSQQkyHB7",
+            "name": "Noel Is Beautifull",
+            "reason": null,
+            "warriorTime": 45565,
+            "worldRecord": 43934,
+            "mapId": "99ee2d18-1d4b-4fc1-9269-390dcfa8c3de",
+            "goldTime": 49000
         }
     ],
     "Other": [
