@@ -49723,8 +49723,29 @@
         "submitter": "0011d4b9-a323-474d-9fe2-92cb38b9fd05",
         "timestampEnd": 1798221600,
         "timestampStart": 1798135200,
-        "timestampUpload": 1797710533,
+        "timestampUpload": 1798204573,
         "weekDay": 3,
+        "year": 2026
+    },
+    "6gFDoj9I04y1n_gC93gSQQkyHB7": {
+        "author": "37f0142c-c603-4245-a0b3-c8e498de093d",
+        "authorTime": 45798,
+        "bronzeTime": 69000,
+        "campaignId": 168458,
+        "goldTime": 49000,
+        "mapId": "99ee2d18-1d4b-4fc1-9269-390dcfa8c3de",
+        "mapUid": "6gFDoj9I04y1n_gC93gSQQkyHB7",
+        "month": 12,
+        "monthDay": 25,
+        "name": "Noel Is Beautifull",
+        "number": 2369,
+        "seasonUid": "35e44ee3-b940-4be6-90dc-ca0338ef5fac",
+        "silverTime": 55000,
+        "submitter": "37f0142c-c603-4245-a0b3-c8e498de093d",
+        "timestampEnd": 1798308000,
+        "timestampStart": 1798221600,
+        "timestampUpload": 1795268704,
+        "weekDay": 4,
         "year": 2026
     }
 }
