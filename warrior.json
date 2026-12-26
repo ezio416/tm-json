@@ -1,5 +1,5 @@
 {
-    "next": 1798315200,
+    "next": 1798401600,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38581,6 +38581,17 @@
             "warriorTime": 45565,
             "worldRecord": 43934,
             "mapId": "99ee2d18-1d4b-4fc1-9269-390dcfa8c3de",
+            "goldTime": 49000
+        },
+        {
+            "authorTime": 45391,
+            "date": "2026-12-26",
+            "mapUid": "oaLMbeD_OlgZ2lJpNIBIaOK4G75",
+            "name": "$o$F44C$E44a$D44th$C44a$B44rs$A44i$944s$z$FFF ft' Sven",
+            "reason": null,
+            "warriorTime": 45347,
+            "worldRecord": 45038,
+            "mapId": "acfc3964-830c-46ab-b89f-8cdabbd2d5e1",
             "goldTime": 49000
         }
     ],
