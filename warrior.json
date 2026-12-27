@@ -1,5 +1,5 @@
 {
-    "next": 1798401600,
+    "next": 1798488000,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38593,6 +38593,17 @@
             "worldRecord": 45038,
             "mapId": "acfc3964-830c-46ab-b89f-8cdabbd2d5e1",
             "goldTime": 49000
+        },
+        {
+            "authorTime": 40512,
+            "date": "2026-12-27",
+            "mapUid": "5eaUPCgxYu35E0jUD2ni9ELO7c7",
+            "name": "$g$o$0C6Grass $39FWobble ",
+            "reason": null,
+            "warriorTime": 40409,
+            "worldRecord": 39685,
+            "mapId": "64956a39-0413-4740-af85-f8b8f0e03f8a",
+            "goldTime": 43000
         }
     ],
     "Other": [
