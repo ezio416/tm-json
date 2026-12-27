@@ -49768,5 +49768,26 @@
         "timestampUpload": 1794930234,
         "weekDay": 5,
         "year": 2026
+    },
+    "5eaUPCgxYu35E0jUD2ni9ELO7c7": {
+        "author": "122711f4-cc0f-494f-916a-c267e91f5b31",
+        "authorTime": 40512,
+        "bronzeTime": 61000,
+        "campaignId": 168650,
+        "goldTime": 43000,
+        "mapId": "64956a39-0413-4740-af85-f8b8f0e03f8a",
+        "mapUid": "5eaUPCgxYu35E0jUD2ni9ELO7c7",
+        "month": 12,
+        "monthDay": 27,
+        "name": "$g$o$0C6Grass $39FWobble ",
+        "number": 2371,
+        "seasonUid": "e68c8e3e-ae85-4279-9a17-3c2d1dee9ce3",
+        "silverTime": 49000,
+        "submitter": "122711f4-cc0f-494f-916a-c267e91f5b31",
+        "timestampEnd": 1798480800,
+        "timestampStart": 1798394400,
+        "timestampUpload": 1784914944,
+        "weekDay": 6,
+        "year": 2026
     }
 }
