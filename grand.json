@@ -1054,5 +1054,27 @@
         "timestampUpload": 1797439063,
         "week": 52,
         "year": 2026
+    },
+    "TJgF4dzhhAE8B9kqfiiMRgxXSKb": {
+        "author": "97ce073f-04c1-4c05-97bd-c3f2602adb66",
+        "authorTime": 457120,
+        "bronzeTime": 686000,
+        "campaignId": 168649,
+        "goldTime": 485000,
+        "mapId": "4b2aa633-b127-4c20-bcf1-d05f871d1f5a",
+        "mapIndex": 0,
+        "mapUid": "TJgF4dzhhAE8B9kqfiiMRgxXSKb",
+        "name": "G - ondor called for aid",
+        "number": 53,
+        "seasonUid": "0d914ba6-62ee-40db-87ac-300ab1fed962",
+        "silverTime": 549000,
+        "submitter": "97ce073f-04c1-4c05-97bd-c3f2602adb66",
+        "timestampEdition": 1798213106,
+        "timestampEnd": 1798995600,
+        "timestampRankingSent": 0,
+        "timestampStart": 1798390800,
+        "timestampUpload": 1777852051,
+        "week": 53,
+        "year": 2026
     }
 }
