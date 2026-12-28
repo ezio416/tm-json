@@ -1,5 +1,5 @@
 {
-    "next": 1798488000,
+    "next": 1798563600,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38604,6 +38604,17 @@
             "worldRecord": 39685,
             "mapId": "64956a39-0413-4740-af85-f8b8f0e03f8a",
             "goldTime": 43000
+        },
+        {
+            "authorTime": 47613,
+            "date": "2026-12-28",
+            "mapUid": "Qn3BHuYDAwnb0rRgBbNTjRyEEpk",
+            "name": "$702Carmin",
+            "reason": null,
+            "warriorTime": 47306,
+            "worldRecord": 45155,
+            "mapId": "268a8d39-bac3-40f9-b32e-6443f5d80994",
+            "goldTime": 51000
         }
     ],
     "Other": [
