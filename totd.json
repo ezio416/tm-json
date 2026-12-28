@@ -49789,5 +49789,26 @@
         "timestampUpload": 1784914944,
         "weekDay": 6,
         "year": 2026
+    },
+    "Qn3BHuYDAwnb0rRgBbNTjRyEEpk": {
+        "author": "08a925d5-478f-40d8-9734-e8a04beec404",
+        "authorTime": 47613,
+        "bronzeTime": 72000,
+        "campaignId": 168652,
+        "goldTime": 51000,
+        "mapId": "268a8d39-bac3-40f9-b32e-6443f5d80994",
+        "mapUid": "Qn3BHuYDAwnb0rRgBbNTjRyEEpk",
+        "month": 12,
+        "monthDay": 28,
+        "name": "$702Carmin",
+        "number": 2372,
+        "seasonUid": "a32d644d-a0d3-4841-a203-94672ec95f8c",
+        "silverTime": 58000,
+        "submitter": "08a925d5-478f-40d8-9734-e8a04beec404",
+        "timestampEnd": 1798567200,
+        "timestampStart": 1798480800,
+        "timestampUpload": 1790774073,
+        "weekDay": 0,
+        "year": 2026
     }
 }
