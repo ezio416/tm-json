@@ -1,5 +1,5 @@
 {
-    "next": 1798563600,
+    "next": 1798574400,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -687,6 +687,19 @@
             "goldTime": 531000,
             "campaignId": 167986,
             "week": 52
+        },
+        {
+            "authorTime": 457120,
+            "mapUid": "TJgF4dzhhAE8B9kqfiiMRgxXSKb",
+            "name": "G - ondor called for aid",
+            "number": 53,
+            "reason": null,
+            "warriorTime": 436731,
+            "worldRecord": 402748,
+            "mapId": "4b2aa633-b127-4c20-bcf1-d05f871d1f5a",
+            "goldTime": 485000,
+            "campaignId": 168649,
+            "week": 53
         }
     ],
     "Seasonal": [
