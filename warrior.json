@@ -1,5 +1,5 @@
 {
-    "next": 1798574400,
+    "next": 1798660800,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38628,6 +38628,17 @@
             "worldRecord": 45155,
             "mapId": "268a8d39-bac3-40f9-b32e-6443f5d80994",
             "goldTime": 51000
+        },
+        {
+            "authorTime": 49814,
+            "date": "2026-12-29",
+            "mapUid": "eX0fMvFowFM1mJr758QS1OpDjEk",
+            "name": "$f30The Fallen $fffCE",
+            "reason": null,
+            "warriorTime": 49800,
+            "worldRecord": 49698,
+            "mapId": "c78a8853-35d8-45c5-a71a-1fea9fc45f84",
+            "goldTime": 53000
         }
     ],
     "Other": [
