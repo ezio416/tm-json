@@ -49810,5 +49810,26 @@
         "timestampUpload": 1790774073,
         "weekDay": 0,
         "year": 2026
+    },
+    "eX0fMvFowFM1mJr758QS1OpDjEk": {
+        "author": "700428de-b484-45eb-9b71-9f70e7db0ed4",
+        "authorTime": 49814,
+        "bronzeTime": 75000,
+        "campaignId": 168653,
+        "goldTime": 53000,
+        "mapId": "c78a8853-35d8-45c5-a71a-1fea9fc45f84",
+        "mapUid": "eX0fMvFowFM1mJr758QS1OpDjEk",
+        "month": 12,
+        "monthDay": 29,
+        "name": "$f30The Fallen $fffCE",
+        "number": 2373,
+        "seasonUid": "0a3ddd46-7d00-4354-8d30-7b10b2d94bc1",
+        "silverTime": 60000,
+        "submitter": "700428de-b484-45eb-9b71-9f70e7db0ed4",
+        "timestampEnd": 1798653600,
+        "timestampStart": 1798567200,
+        "timestampUpload": 1779184044,
+        "weekDay": 1,
+        "year": 2026
     }
 }
