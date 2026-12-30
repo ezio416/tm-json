@@ -49831,5 +49831,26 @@
         "timestampUpload": 1779184044,
         "weekDay": 1,
         "year": 2026
+    },
+    "6dzbQwgzHUUo9TgFOFgcV10y0PU": {
+        "author": "c05e95df-bc71-4dc0-a6b6-4ffc0dace3d5",
+        "authorTime": 56191,
+        "bronzeTime": 85000,
+        "campaignId": 169200,
+        "goldTime": 60000,
+        "mapId": "810ca8a6-87d4-4334-8df5-29c8c8d1cfad",
+        "mapUid": "6dzbQwgzHUUo9TgFOFgcV10y0PU",
+        "month": 12,
+        "monthDay": 30,
+        "name": "TSE - Heroes die too ft' Sirius & Luca",
+        "number": 2374,
+        "seasonUid": "60008ac6-6890-417e-a615-ef1b130f0148",
+        "silverTime": 68000,
+        "submitter": "c05e95df-bc71-4dc0-a6b6-4ffc0dace3d5",
+        "timestampEnd": 1798740000,
+        "timestampStart": 1798653600,
+        "timestampUpload": 1795647959,
+        "weekDay": 2,
+        "year": 2026
     }
 }
