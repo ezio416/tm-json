@@ -1,5 +1,5 @@
 {
-    "next": 1798747200,
+    "next": 1798833600,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38650,6 +38650,17 @@
             "worldRecord": 55573,
             "mapId": "810ca8a6-87d4-4334-8df5-29c8c8d1cfad",
             "goldTime": 60000
+        },
+        {
+            "authorTime": 48000,
+            "date": "2026-12-31",
+            "mapUid": "YvkTTcMtKkFaAVS9mIe0VfTZHD5",
+            "name": "$s$abaCl$9a8if$9a7fS$8a7l$6a6i$5a5d$0b1e $777ft $fffThounej",
+            "reason": null,
+            "warriorTime": 47821,
+            "worldRecord": 46563,
+            "mapId": "3c65346c-6444-4abc-8858-9d8996f194e7",
+            "goldTime": 51000
         }
     ],
     "Other": [
