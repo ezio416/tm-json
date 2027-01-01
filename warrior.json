@@ -1,5 +1,5 @@
 {
-    "next": 1798833600,
+    "next": 1798920000,
     "indices": {
         "0-0": 0,
         "0-1": 1,
@@ -38661,6 +38661,17 @@
             "worldRecord": 46563,
             "mapId": "3c65346c-6444-4abc-8858-9d8996f194e7",
             "goldTime": 51000
+        },
+        {
+            "authorTime": 37954,
+            "date": "2027-01-01",
+            "mapUid": "pxBDQ2QuuhCCYtsKoRuaJMn80Ng",
+            "name": "$s$o$00FFalling $F60with $00FStyle $FFF$i feat Nolafus",
+            "reason": null,
+            "warriorTime": 37789,
+            "worldRecord": 36629,
+            "mapId": "f5ade58c-2f95-4786-a7fb-a4fe67c52c86",
+            "goldTime": 41000
         }
     ],
     "Other": [
