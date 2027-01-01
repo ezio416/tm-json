@@ -49873,5 +49873,26 @@
         "timestampUpload": 1796827515,
         "weekDay": 3,
         "year": 2026
+    },
+    "pxBDQ2QuuhCCYtsKoRuaJMn80Ng": {
+        "author": "530d27e1-af5a-436a-b96e-ce67422b9abc",
+        "authorTime": 37954,
+        "bronzeTime": 57000,
+        "campaignId": 169423,
+        "goldTime": 41000,
+        "mapId": "f5ade58c-2f95-4786-a7fb-a4fe67c52c86",
+        "mapUid": "pxBDQ2QuuhCCYtsKoRuaJMn80Ng",
+        "month": 1,
+        "monthDay": 1,
+        "name": "$s$o$00FFalling $F60with $00FStyle $FFF$i feat Nolafus",
+        "number": 2376,
+        "seasonUid": "4b4159e9-b4df-4b40-82ce-30398665cb74",
+        "silverTime": 46000,
+        "submitter": "530d27e1-af5a-436a-b96e-ce67422b9abc",
+        "timestampEnd": 1798912800,
+        "timestampStart": 1798826400,
+        "timestampUpload": 1735132652,
+        "weekDay": 4,
+        "year": 2027
     }
 }
